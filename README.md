@@ -78,7 +78,7 @@ the move option is used to change the position of a selected component. it can a
 
 
 
-![Uploading Technical Drawing Sheet with Updated Title Block.png…]()
+<img width="885" height="616" alt="Screenshot 2026-12-16 175111" src="https://github.com/user-attachments/assets/c58963c0-af06-45ac-8bcd-7552150ebc93" />
 
 
 
